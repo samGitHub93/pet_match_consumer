@@ -9,7 +9,7 @@ export class ConsumerController {
 
     @MessagePattern('request_validated')
     handleValidated(@Payload() message: any) {
-        console.log('Final consumer ha ricevuto:', message.value);
-        // Qui puoi notificare il frontend, aggiornare DB, ecc.
+        console.log('Final consumer receives:', message.value);
+        // Service with FB publication
     }
 }
